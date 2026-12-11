@@ -45,9 +45,9 @@ Also useful before launch: [`scripts/check-headers.sh`](scripts/check-headers.sh
 ## Scripts
 | Script | What it checks | Run |
 |---|---|---|
-| `check-secrets.sh` | Common secret patterns in tracked files and in your built frontend bundle | `./scripts/check-secrets.sh [build-dir]` |
+| `check-secrets.sh` | Common secret patterns in tracked files and in your built frontend bundle | `bash scripts/check-secrets.sh [build-dir]` |
 | `supabase-rls-check.sql` | Public tables without RLS, RLS with no policies, and policies open to everyone | Paste into the Supabase SQL editor |
-| `check-headers.sh` | HTTPS redirect, HSTS, CSP, nosniff, framing and referrer headers | `./scripts/check-headers.sh https://your-app.com` |
+| `check-headers.sh` | HTTPS redirect, HSTS, CSP, nosniff, framing and referrer headers | `bash scripts/check-headers.sh https://your-app.com` |
 
 They're quick, read-only checks. A clean result doesn't mean the app is secure. It means the obvious holes are closed.
 
